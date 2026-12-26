@@ -1,0 +1,7 @@
+detour saving per step at amplitude 1 49/1280
+index 1 4 masses each equal to 2^ -259
+index 2 4 masses each equal to 2^ -260
+index 8 4 masses each equal to 2^ -266
+index 24 4 masses each equal to 2^ -282
+constant-law full box, n=2, U_n=2
+integer rounding verified
